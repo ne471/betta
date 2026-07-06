@@ -1,0 +1,20 @@
+Origin: myiso
+Label: myiso
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Static architecture manifest mapping suite indices.
+MD5Sum:
+ 3d86d40f2fc7bedd577c4eb0847a910d 377 Packages
+ 04c8225eb24537217c9eec5bce9a2884 289 Packages.gz
+ 04c8225eb24537217c9eec5bce9a2884 289 Packages.bz2
+SHA1:
+ e07a54ed09e11395fa5f4857062aefe6a4923363 377 Packages
+ 0c047ce1f680feec5c8d477b08bf37c80b4c0e89 289 Packages.gz
+ 0c047ce1f680feec5c8d477b08bf37c80b4c0e89 289 Packages.bz2
+SHA256:
+ a82a16194f6c3847d48425bdc2a953869c92bd3745b6671b383695bddb4d9b25 377 Packages
+ 56420ae852640c381c0519f8fc098acdee225777211839884c7924dd545ae537 289 Packages.gz
+ 56420ae852640c381c0519f8fc098acdee225777211839884c7924dd545ae537 289 Packages.bz2
